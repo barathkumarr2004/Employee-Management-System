@@ -1,0 +1,76 @@
+.admin-container {
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+button{
+  padding: 7px;
+  border-radius: 10px;
+}
+.admin-layout {
+  display: flex;
+  gap: 20px;
+}
+
+.leave-section {
+  flex: 1 1 30%;
+  background-color: #f9f9f9;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.employee-section {
+  flex: 1 1 70%;
+}
+
+.employee-form {
+  background-color: #f9f9f9;
+  padding: 30px;
+  margin: 10px;
+
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.employee-form h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.employee-form input,
+.employee-form select,
+.employee-form button {
+  display: block;
+  width: 80%;
+  padding: 10px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 16px;
+}
+
+.employee-form button {
+  background-color: #007bff;
+  color: white;
+  cursor: pointer;
+  border: none;
+}
+
+.employee-form button:hover {
+  background-color: #0056b3;
+}
+
+
+#resize{
+  width: 20px;
+}
+
+.employee-card,
+.leave-request {
+  background-color: #fff;
+  padding: 8px;
+  margin-bottom: 15px;
+  border-radius: 20px;
+  box-shadow: 6px 2px 4px rgba(0, 0, 0, 0.1);
+}
